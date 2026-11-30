@@ -1,0 +1,470 @@
+{
+  "nodes": [
+    {
+      "id": "water_dispenser_schematic_isolated_module_schematic",
+      "label": "Water Dispenser Schematic - Isolated Module Wiring Diagram",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_arduino_nano",
+      "label": "Arduino Nano (controller)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_hc_sr04",
+      "label": "HC-SR04 Ultrasonic Distance Sensor (Trig D5, Echo D6)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_i2c_lcd_16x2",
+      "label": "I2C LCD 16x2 Display (A4 SDA, A5 SCL)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_isolated_mosfet_module_lr7843",
+      "label": "Isolated MOSFET Module (LR7843, optocoupler-isolated pump driver)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_dc_pump",
+      "label": "DC Submersible Pump (3-6 V)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_4xaa_battery_pack",
+      "label": "4xAA Battery Pack (at least 6 V, separate load-side supply)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_start_pushbutton",
+      "label": "Start Pushbutton (Nano D2)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_mode_switch_spdt",
+      "label": "Mode Switch - SPDT Slide (Nano D4, open/closed-loop select)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_flyback_diode",
+      "label": "Flyback Diode (across the pump)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_five_volt_rail",
+      "label": "5 V Signal Rail (Nano 5V pin feeding sensor and LCD VCC)",
+      "file_type": "image",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_optocoupler_isolation",
+      "label": "Optocoupler Isolation Between Signal Side and Load Side",
+      "file_type": "rationale",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_separate_ground_nets",
+      "label": "Separate Nano-Side Ground vs Battery/Pump Ground Nets",
+      "file_type": "rationale",
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_arduino_nano",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_hc_sr04",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_i2c_lcd_16x2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_isolated_mosfet_module_lr7843",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_dc_pump",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_4xaa_battery_pack",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_start_pushbutton",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_mode_switch_spdt",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_flyback_diode",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_optocoupler_isolation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_schematic",
+      "target": "water_dispenser_schematic_isolated_module_separate_ground_nets",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_start_pushbutton",
+      "target": "water_dispenser_schematic_isolated_module_arduino_nano",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_mode_switch_spdt",
+      "target": "water_dispenser_schematic_isolated_module_arduino_nano",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_arduino_nano",
+      "target": "water_dispenser_schematic_isolated_module_hc_sr04",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_hc_sr04",
+      "target": "water_dispenser_schematic_isolated_module_arduino_nano",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_arduino_nano",
+      "target": "water_dispenser_schematic_isolated_module_i2c_lcd_16x2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_arduino_nano",
+      "target": "water_dispenser_schematic_isolated_module_five_volt_rail",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_five_volt_rail",
+      "target": "water_dispenser_schematic_isolated_module_hc_sr04",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_five_volt_rail",
+      "target": "water_dispenser_schematic_isolated_module_i2c_lcd_16x2",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_arduino_nano",
+      "target": "water_dispenser_schematic_isolated_module_isolated_mosfet_module_lr7843",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_isolated_mosfet_module_lr7843",
+      "target": "water_dispenser_schematic_isolated_module_dc_pump",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_4xaa_battery_pack",
+      "target": "water_dispenser_schematic_isolated_module_isolated_mosfet_module_lr7843",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_4xaa_battery_pack",
+      "target": "water_dispenser_schematic_isolated_module_dc_pump",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_flyback_diode",
+      "target": "water_dispenser_schematic_isolated_module_dc_pump",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_isolated_mosfet_module_lr7843",
+      "target": "water_dispenser_schematic_isolated_module_optocoupler_isolation",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_optocoupler_isolation",
+      "target": "water_dispenser_schematic_isolated_module_separate_ground_nets",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "water_dispenser_schematic_isolated_module_flyback_diode",
+      "target": "water_dispenser_schematic_isolated_module_isolated_mosfet_module_lr7843",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "water_dispenser_schematic_isolated_module_signal_side_subsystem",
+      "label": "Signal-Side Subsystem (Nano, HC-SR04, LCD, button, switch, 5V rail, signal GND)",
+      "nodes": [
+        "water_dispenser_schematic_isolated_module_arduino_nano",
+        "water_dispenser_schematic_isolated_module_hc_sr04",
+        "water_dispenser_schematic_isolated_module_i2c_lcd_16x2",
+        "water_dispenser_schematic_isolated_module_start_pushbutton",
+        "water_dispenser_schematic_isolated_module_mode_switch_spdt",
+        "water_dispenser_schematic_isolated_module_five_volt_rail"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png"
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_load_side_subsystem",
+      "label": "Isolated Load-Side Subsystem (4xAA pack, MOSFET module, pump, flyback diode)",
+      "nodes": [
+        "water_dispenser_schematic_isolated_module_4xaa_battery_pack",
+        "water_dispenser_schematic_isolated_module_isolated_mosfet_module_lr7843",
+        "water_dispenser_schematic_isolated_module_dc_pump",
+        "water_dispenser_schematic_isolated_module_flyback_diode"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png"
+    },
+    {
+      "id": "water_dispenser_schematic_isolated_module_closed_loop_feedback_path",
+      "label": "On-Off Closed-Loop Feedback Path (HC-SR04 to Nano to MOSFET driver to pump)",
+      "nodes": [
+        "water_dispenser_schematic_isolated_module_hc_sr04",
+        "water_dispenser_schematic_isolated_module_arduino_nano",
+        "water_dispenser_schematic_isolated_module_isolated_mosfet_module_lr7843",
+        "water_dispenser_schematic_isolated_module_dc_pump"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "coverage": {
+    "/media/rollie/Storage/Documents/obsidian/acads/acads/Feedback/Finals/Project/project-1/water_dispenser_schematic_isolated_module.png": 1
+  }
+}
