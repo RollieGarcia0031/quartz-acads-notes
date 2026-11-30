@@ -22,7 +22,7 @@
     "prebuild": "npm run install-plugins",
     "changeset": "changeset",
     "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts --no-audit --no-fund",
-    "sync": "rsync -av --delete --exclude='.obsidian' --exclude='.git' --exclude='.trash' /media/rollie/Storage/Documents/obsidian/acads/acads/ ./content/ && git add . && git commit -m 'Update notes' && git push"
+    "sync": "rsync -av --delete --exclude='.obsidian' --exclude='.git' --exclude='.trash' /media/rollie/Storage/Documents/obsidian/acads/acads/ ./content/ && git add . && git commit -m 'Update notes' && git push origin main"
   },
   "engines": {
     "npm": ">=10.9.2",
